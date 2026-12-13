@@ -1,0 +1,5 @@
+menu "Wireless reed-switch riichi"
+config RIICHI_REMOTE_MAC
+    string "Paired Atom Lite station MAC (empty disables receiver)"
+    default ""
+endmenu

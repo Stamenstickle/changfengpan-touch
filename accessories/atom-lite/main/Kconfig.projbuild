@@ -1,0 +1,21 @@
+menu "Atom Lite riichi switches"
+config ATOM_SCOREBOARD_MAC
+    string "Touchscreen station MAC"
+    default ""
+config ATOM_P1_GPIO
+    int "P1 reed GPIO (-1 disables)"
+    range -1 33
+    default 33
+config ATOM_P2_GPIO
+    int "P2 reed GPIO (-1 disables)"
+    range -1 33
+    default 23
+config ATOM_P3_GPIO
+    int "P3 reed GPIO (-1 disables)"
+    range -1 33
+    default 19
+config ATOM_P4_GPIO
+    int "P4 reed GPIO (-1 disables)"
+    range -1 33
+    default 22
+endmenu

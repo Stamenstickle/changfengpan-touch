@@ -1,0 +1,13 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+.tools/
+__pycache__/
+dist/
+firmware/
+*.log
+log.*.txt
+.DS_Store
+Thumbs.db
+.vscode/
